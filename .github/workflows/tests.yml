@@ -1,12 +1,8 @@
 name: tests
 
 on:
-  push:
-    branches-ignore:
-      - 'gh-pages'
   pull_request:
-    branches-ignore:
-      - 'gh-pages'
+    branches: ["cibt-base-b2a9dea12582"]
 
 permissions:
   contents: read
